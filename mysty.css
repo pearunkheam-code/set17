@@ -1,0 +1,127 @@
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Battambang', 'Khula', sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364); /* ពណ៌ background បែបទំនើប */
+            padding: 20px;
+        }
+
+        .profile-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px); /* ធ្វើឲ្យ background ព្រិលៗបែបកញ្ចក់ */
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 40px 30px;
+            border-radius: 20px;
+            width: 100%;
+            max-width: 400px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+            transition: transform 0.3s ease;
+        }
+
+        .profile-card:hover {
+            transform: translateY(-5px); /* រំកិលឡើងលើបន្តិចពេលយកម៉ៅស៍ទៅដាក់ពីលើ */
+        }
+
+        /* រូបតំណាងក្បាលសិស្ស IT */
+        .avatar {
+            width: 110px;
+            height: 110px;
+            background: linear-gradient(45deg, #00c6ff, #0072ff);
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 45px;
+            color: white;
+            box-shadow: 0 8px 20px rgba(0, 114, 255, 0.4);
+        }
+
+        h1 {
+            color: #ffffff;
+            font-size: 24px;
+            margin-bottom: 5px;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+        }
+
+        .title {
+            color: #00c6ff;
+            font-size: 15px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 25px;
+            font-weight: bold;
+        }
+
+        .info-box {
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 12px;
+            padding: 15px;
+            margin-bottom: 25px;
+            text-align: left;
+            border-left: 4px solid #00c6ff;
+        }
+
+        .info-item {
+            color: #e0e0e0;
+            font-size: 15px;
+            margin-bottom: 10px;
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .info-item:last-child {
+            margin-bottom: 0;
+        }
+
+        .info-label {
+            color: #888;
+        }
+
+        .info-value {
+            font-weight: bold;
+            color: #fff;
+        }
+
+        .status-badge {
+            background: rgba(255, 75, 75, 0.15);
+            color: #ff4b4b;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 13px;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 30px;
+            border: 1px solid rgba(255, 75, 75, 0.3);
+        }
+
+        /* ប៊ូតុងទំនាក់ទំនង */
+        .btn-contact {
+            display: block;
+            background: linear-gradient(45deg, #00c6ff, #0072ff);
+            color: white;
+            text-decoration: none;
+            padding: 14px;
+            border-radius: 12px;
+            font-weight: bold;
+            font-size: 16px;
+            box-shadow: 0 5px 15px rgba(0, 114, 255, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .btn-contact:hover {
+            background: linear-gradient(45deg, #0072ff, #00c6ff);
+            box-shadow: 0 8px 25px rgba(0, 114, 255, 0.5);
+            transform: scale(1.02);
+        }
